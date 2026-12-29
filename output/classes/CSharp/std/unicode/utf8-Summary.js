@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.unicode.utf8","utf8");NDSummary.OnSummaryLoaded("CSharpClass:std.unicode.utf8",[["C#","CSharp"]],[["Structs","Struct"]],[[777,0,0,"<span class=\"Qualifier\">std.&#8203;unicode.</span>&#8203;utf8"]]);

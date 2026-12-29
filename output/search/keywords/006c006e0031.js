@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("ln1",["Function"],[["ln10",,[["std::math",,,,0,"File:math/constants.g:std.math.ln10"]]]]);

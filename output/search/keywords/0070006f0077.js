@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("pow",["Function"],[["pow",,[[,,,,0,"File:math/generic.g:pow"]]]]);

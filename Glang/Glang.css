@@ -1,0 +1,355 @@
+
+:root {
+    --fg: black;
+    --bg: white;
+    --header: white;
+}
+
+body {
+    background-color: var(--bg);
+}
+
+.NDClassPrototype .CPEntry {
+    background-color: var(--bg);
+    scrollbar-color: black;
+}
+
+.BlackTheme #NDHeader {
+    z-index: 10;
+    background-color: var(--bg);
+    color: var(--bg);
+    box-shadow: -1px -6px 16px rgb(4 4 4);
+}
+
+.BlackTheme #HTitle a {
+    color: var(--fg);
+    letter-spacing: 0.035em;
+}
+
+.BlackTheme #HTitle a {
+    color: var(--fg);
+    letter-spacing: 0.035em;
+}
+
+.BlackTheme #HSubtitle > a {
+    color: var(--fg);
+}
+
+.BlackTheme a,
+.BlackTheme .CTitle a {
+    color: var(--fg);
+}
+
+.BlackTheme a:hover,
+.BlackTheme .CTitle a:hover {
+    color: #ffc178;
+}
+
+.BlackTheme .SHKeyword {
+    color: #83b9ff;
+}
+
+.BlackTheme .SHNumber {
+    color: #d6a8ff;
+}
+
+.BlackTheme .SHString {
+    color: #a8df9b;
+}
+
+.BlackTheme .SHComment {
+    color: #89979a;
+}
+
+.BlackTheme .SHMetadata {
+    color: #ffc978;
+}
+
+.LightTheme.NDFramePage body {
+    background-color: #dce3dd;
+}
+
+.LightTheme #NDHeader {
+    z-index: 10;
+    color: #222722;
+    background-color: var(--header);
+    background-image: url("images/glang.png");
+    background-repeat: no-repeat;
+    background-position: .75rem center;
+    background-size: 44px 44px;
+    padding-left: 3.5rem;
+    border-bottom: 0;
+    box-shadow: 0 6px 16px rgba(34, 38, 33, 0.18);
+    animation: 500ms logo_move;
+}
+
+@keyframes logo_move {
+    from {
+        background-position: -50px center;
+    }
+
+    to {
+        background-position: .75rem center;
+    }
+}
+
+.DarkTheme #NDHeader,
+.BlackTheme #NDHeader,
+.DarkTheme .HContent,
+.BlackTheme .HContent,
+.NDHomePage body {
+    background-image: none;
+}
+
+.LightTheme #HTitle a {
+    color: #202420;
+    letter-spacing: 0.035em;
+}
+
+.LightTheme #HTitle,
+.LightTheme #HSubtitle {
+    padding-left: .35rem;
+}
+
+.LightTheme #HSubtitle,
+.LightTheme #HSubtitle a {
+    color: #3e443f;
+}
+
+.LightTheme #NDSearchField {
+    color: black;
+    background-color: white;
+    border: 0.5/px solid #a9aaa2;
+    padding: .5rem .85rem .5rem 2.15rem;
+    box-shadow: 0 2px 7px rgba(42, 40, 34, 0.12), inset 0 1px 1px rgba(255, 255, 255, 0.8);
+    transition: background-color .15s ease, border-color .15s ease, box-shadow .15s ease;
+    border-radius: 0;
+}
+
+.LightTheme #NDSearchField:focus {
+    background-color: white;
+    border-color: black;
+    box-shadow: 0 0 0 3px rgba(187, 112, 45, 0.17), 0 4px 12px rgba(42, 40, 34, 0.16);
+}
+
+.LightTheme #NDSearchResults {
+    background-color: var(--bg);
+    border-color: #fbab02;
+    box-shadow: 0 12px 30px rgba(34, 38, 33, 0.2), 0 3px 8px rgba(34, 38, 33, 0.1);
+}
+
+.LightTheme #NDMenu {
+    background-color: var(--bg);
+    scrollbar-color: black;
+    box-shadow: 4px 0 14px rgba(42, 40, 34, 0.08);
+}
+
+.LightTheme #NDMenu::-webkit-scrollbar-track,
+.LightTheme #NDMenu::-webkit-scrollbar-corner {
+    background-color: #e2e8e2;
+}
+
+.LightTheme #NDMenu::-webkit-scrollbar-thumb {
+    background-color: #aab8ae;
+    border-color: #e2e8e2;
+}
+
+.LightTheme #NDSummary {
+    background-color: var(--bg);
+    border-left-color: var(--fg);
+    border-right-color: var(--fg);
+    scrollbar-color: black;
+    box-shadow: 3px 0 12px rgba(42, 40, 34, 0.07);
+}
+
+.LightTheme #NDSummary::-webkit-scrollbar-track,
+.LightTheme #NDSummary::-webkit-scrollbar-corner {
+    background-color: #e9ede8;
+}
+
+.LightTheme #NDSummary::-webkit-scrollbar-thumb {
+    background-color: #aebbb2;
+    border-color: #e9ede8;
+}
+
+.LightTheme #MTabBar {
+    background-color: var(--bg);
+    box-shadow: 0 -1px 0 0 #c0ccc3 inset;
+}
+
+.LightTheme .MTab {
+    background-color: var(--bg);
+    opacity: 0.82;
+}
+
+.LightTheme .MTab.Selected,
+.LightTheme .MTab:hover {
+    background-color: #edf1ed;
+    border-bottom-color: #edf1ed;
+    opacity: 1;
+}
+
+.LightTheme .MTabTitle,
+.LightTheme .MTabAsFolder .MTabTitle,
+.LightTheme .MEntry,
+.LightTheme a.MEntry {
+    color: #202420;
+}
+
+.LightTheme a.MEntry:hover,
+.LightTheme a.MEntry:active {
+    color: #202420;
+    background-color: #d1ded4;
+}
+
+.LightTheme #NDMenu .MEntry.Selected {
+    color: #202420;
+    background-color: #eee2d2;
+    border-left: 3px solid #bd6d23;
+    font-weight: 700;
+    padding-left: calc(.75rem - 3px);
+    box-shadow: 0 2px 6px rgba(65, 50, 34, 0.1);
+}
+
+.LightTheme #NDMenu a.MEntry:focus,
+.LightTheme #NDSummary a.SuEntry:focus {
+    outline: 2px solid #bd6d23;
+    outline-offset: -2px;
+}
+
+.LightTheme .MFolder.Parent {
+    color: #202420;
+    border-bottom-color: #c2cec5;
+}
+
+.LightTheme .MFolderIcon {
+    background-color: #e2e8e2;
+}
+
+.LightTheme a.MEntry:hover .MFolderIcon,
+.LightTheme a.MEntry:active .MFolderIcon {
+    background-color: #d1ded4;
+}
+
+.LightTheme .MFolder.Selected {
+    border-bottom-color: #b66a24;
+}
+
+.LightTheme .SuEntry {
+    color: #202420;
+}
+
+.LightTheme .SuEntry.TClass,
+.LightTheme .SuEntry.TInterface,
+.LightTheme .SuEntry.TStruct,
+.LightTheme .SuEntry.TSection,
+.LightTheme .SuEntry.TDatabase,
+.LightTheme .SuEntry.TDatabaseTable,
+.LightTheme .SuEntry.TFile.first {
+    color: #343a35;
+    border-bottom-color: #c2cec5;
+}
+
+.LightTheme .SuEntry.TGroup {
+    color: #8d4b12;
+}
+
+.LightTheme a.SuEntry:hover,
+.LightTheme a.SuEntry:active {
+    color: #202420;
+    background-color: #eee5da;
+    border-radius: 4px;
+}
+
+.LightTheme #NDFooter {
+    border: none;
+    color: var(--fg);
+    background-color: var(--bg);
+    box-shadow: 4px 0 14px rgba(42, 40, 34, 0.08);
+    z-index: 5;
+}
+
+.LightTheme #NDFooter a {
+    color: #202420;
+}
+
+.LightTheme #NDContent {
+    background-color: white;
+}
+
+.LightTheme.NDContentPage body {
+    color: black;
+    background-color: white;
+}
+
+.LightTheme .CTitle {
+    border-color: black;
+}
+
+.LightTheme .CTitle .Qualifier {
+    color: #66776c;
+}
+
+.LightTheme .TClass .CTitle,
+.LightTheme .TInterface .CTitle,
+.LightTheme .TStruct .CTitle,
+.LightTheme .TSection .CTitle,
+.LightTheme .TFile.first .CTitle {
+    border-color: #aab9ae;
+}
+
+.LightTheme .CTopic a:link,
+.LightTheme .CTopic a:visited,
+.LightTheme .CTopic a:hover {
+    color: #202420;
+}
+
+.LightTheme a,
+.LightTheme .CTitle a {
+    color: #202420;
+}
+
+.LightTheme a:hover,
+.LightTheme .CTitle a:hover {
+    color: #202420;
+    text-decoration: underline;
+}
+
+.LightTheme .NDPrototype,
+.LightTheme .NDClassPrototype {
+    color: #29372f;
+    background-color: #e5eae5;
+    border-color: #c2ccc4;
+    scrollbar-color: #aeb9b0 #e5eae5;
+    box-shadow: 0 3px 9px rgba(42, 40, 34, 0.08);
+}
+
+.LightTheme .NDPrototype::-webkit-scrollbar-track,
+.LightTheme .NDClassPrototype::-webkit-scrollbar-track {
+    background-color: #e5eae5;
+}
+
+.LightTheme .NDPrototype::-webkit-scrollbar-thumb,
+.LightTheme .NDClassPrototype::-webkit-scrollbar-thumb {
+    background-color: #aeb9b0;
+}
+
+.LightTheme .SHKeyword {
+    color: #2857a4;
+}
+
+.LightTheme .SHNumber {
+    color: #7541a5;
+}
+
+.LightTheme .SHString {
+    color: #35723a;
+}
+
+.LightTheme .SHComment {
+    color: #687975;
+}
+
+.LightTheme .SHMetadata {
+    color: #946100;
+}

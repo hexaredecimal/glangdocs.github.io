@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.fs.file.DirEntry","DirEntry");NDSummary.OnSummaryLoaded("CSharpClass:std.fs.file.DirEntry",[["C#","CSharp"]],[["Structs","Struct"]],[[332,0,0,"<span class=\"Qualifier\">std.&#8203;fs.&#8203;file.</span>&#8203;DirEntry"]]);

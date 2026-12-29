@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("ok_",["Function"],[["ok_opt",,[[,,,,0,"File:result.g:ok_opt"]]],["ok_or",,[[,,,,0,"File:result.g:ok_or"]]]]);

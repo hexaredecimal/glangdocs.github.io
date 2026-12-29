@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("sym",["Struct"],[["symbol",,[["std",,,,0,"File:symbol.g:std.symbol","CSharpClass:std.symbol"]]]]);

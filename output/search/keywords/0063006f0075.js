@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("cou",["Function","Variable"],[["count",,[[,,,,0,"File:algo/lazy/consumers.g:count"],["std.memory.Owned",,,,1,"File:memory/owned.g:std.memory.Owned.count","CSharpClass:std.memory.Owned:count"],["std::binary",,,,0,"File:binary/search.g:std.binary.count"]]]]);

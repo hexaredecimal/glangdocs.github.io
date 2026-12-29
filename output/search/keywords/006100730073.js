@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("ass",["Function"],[["assert",,[[,,,,0,"File:assert.g:assert"]]],["assert_eq",,[[,,,,0,"File:assert.g:assert_eq"]]],["assert_ne",,[[,,,,0,"File:assert.g:assert_ne"]]],["assert_ok",,[[,,,,0,"File:assert.g:assert_ok"]]],["assert_some",,[[,,,,0,"File:assert.g:assert_some"]]]]);

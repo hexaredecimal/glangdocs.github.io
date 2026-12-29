@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("ali",["Function"],[["align",,[["std::reflect::Type",,,,0,"File:reflect/types.g:std.reflect.Type.align"]]]]);

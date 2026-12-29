@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.reflect.Type","Type");NDSummary.OnSummaryLoaded("CSharpClass:std.reflect.Type",[["C#","CSharp"]],[["Structs","Struct"]],[[584,0,0,"<span class=\"Qualifier\">std.&#8203;reflect.</span>&#8203;Type"]]);

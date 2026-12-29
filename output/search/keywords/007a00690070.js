@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("zip",["Function"],[["zip",,[[,,,,0,"File:algo/lazy/adaptors.g:zip"]]],["zip_option",,[[,,,,0,"File:option.g:zip_option"]]]]);

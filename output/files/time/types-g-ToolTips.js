@@ -1,0 +1,1 @@
+﻿NDContentPage.OnToolTipsLoaded({789:"<div class=\"NDToolTip TEnumeration LCSharp\"><div id=\"NDPrototype789\" class=\"NDPrototype\"><div class=\"PSection PPlainSection\"><span class=\"SHKeyword\">enum</span> std::time::Month</div></div><div class=\"TTSummary\">Calendar months (`January` .. `December`).</div></div>"});

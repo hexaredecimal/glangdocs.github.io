@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("sub",["Function"],[["sub",,[[,,,,0,"File:time/duration.g:sub"]]]]);

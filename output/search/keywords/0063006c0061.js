@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("cla",["Function"],[["clamp",,[[,,,,0,"File:math/generic.g:clamp"]]]]);

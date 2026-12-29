@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("tan",["Function"],[["tan",,[["std::math",,,,0,"File:math/trig.g:std.math.tan"]]],["tanh",,[["std::math",,,,0,"File:math/trig.g:std.math.tanh"]]]]);

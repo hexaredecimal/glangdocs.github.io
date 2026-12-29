@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("put",["Function"],[["puts",,[["std",,,,0,"File:io/print.g:std.puts"]]]]);

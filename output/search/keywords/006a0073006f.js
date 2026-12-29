@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("jso",["Struct","Function"],[["json",,[["std.codec",,,,0,"File:codec/json/value.g:std.codec.json","CSharpClass:std.codec.json"]]],["json_to_reflect",,[["std::codec::json",,,,1,"File:codec/json/codec.g:std.codec.json.json_to_reflect"]]]]);

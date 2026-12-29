@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("File:memory/rc.g","rc.g");NDSummary.OnSummaryLoaded("File:memory/rc.g",[["C#","CSharp"]],[["Functions","Function"],["Groups","Group"]],[[493,0,1,"Functions","Functions"],[494,0,0,"to_box","to_box"],[495,0,0,"ptr","ptr"],[496,0,0,"get_ptr","get_ptr"],[497,0,0,"use_count","use_count"]]);

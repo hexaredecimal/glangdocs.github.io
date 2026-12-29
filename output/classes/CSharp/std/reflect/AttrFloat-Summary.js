@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.reflect.AttrFloat","AttrFloat");NDSummary.OnSummaryLoaded("CSharpClass:std.reflect.AttrFloat",[["C#","CSharp"]],[["Structs","Struct"]],[[555,0,0,"<span class=\"Qualifier\">std.&#8203;reflect.</span>&#8203;AttrFloat"]]);

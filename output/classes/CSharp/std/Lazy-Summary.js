@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.Lazy","Lazy");NDSummary.OnSummaryLoaded("CSharpClass:std.Lazy",[["C#","CSharp"]],[["Structs","Struct"]],[[18,0,0,"<span class=\"Qualifier\">std.</span>&#8203;Lazy"]]);

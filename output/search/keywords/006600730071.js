@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("fsq",["Function"],[["fsqrt",,[["std::math",,,,0,"File:math/exp.g:std.math.fsqrt"]]]]);

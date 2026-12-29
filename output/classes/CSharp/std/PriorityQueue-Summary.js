@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.PriorityQueue","PriorityQueue");NDSummary.OnSummaryLoaded("CSharpClass:std.PriorityQueue",[["C#","CSharp"]],[["Structs","Struct"]],[[242,0,0,"<span class=\"Qualifier\">std.</span>&#8203;PriorityQueue"]]);

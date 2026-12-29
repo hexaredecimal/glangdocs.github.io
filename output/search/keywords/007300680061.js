@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("sha",["Function"],[["sha256",,[["std::digest",,,,0,"File:digest/sha256.g:std.digest.sha256"]]],["sha256_hex",,[["std::digest",,,,0,"File:digest/sha256.g:std.digest.sha256_hex"]]],["sha256_str",,[["std::digest",,,,0,"File:digest/sha256.g:std.digest.sha256_str"]]]]);

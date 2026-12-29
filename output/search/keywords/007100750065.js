@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("que",["Struct"],[["Queue",,[["std",,,,0,"File:container/queue.g:std.Queue","CSharpClass:std.Queue"]]]]);

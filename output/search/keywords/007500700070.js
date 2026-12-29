@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("upp",["Function"],[["upper_bound",,[[,,,,0,"File:algo/search.g:upper_bound"]]],["upper_case",,[["std::unicode",,,,0,"File:unicode/types.g:std.unicode.upper_case"]]]]);

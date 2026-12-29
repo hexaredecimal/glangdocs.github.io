@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("seq",["Struct"],[["sequence",,[["std",,,,0,"File:algo/lazy/core.g:std.sequence","CSharpClass:std.sequence"]]]]);

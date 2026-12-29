@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("cut",["Function"],[["cut",,[[,,,,0,"File:string/search.g:cut"],["std::binary",,,,0,"File:binary/search.g:std.binary.cut"]]],["cut_prefix",,[["std::binary",,,,0,"File:binary/search.g:std.binary.cut_prefix"]]],["cut_suffix",,[["std::binary",,,,0,"File:binary/search.g:std.binary.cut_suffix"]]]]);

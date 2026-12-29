@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("File:unicode/fold.g","fold.g");NDSummary.OnSummaryLoaded("File:unicode/fold.g",[["C#","CSharp"]],[["Functions","Function"],["Groups","Group"]],[[844,0,1,"Functions","Functions"],[845,0,0,"<span class=\"Qualifier\">std::&#8203;unicode::</span>&#8203;simple_fold","std.unicode.simple_fold"]]);

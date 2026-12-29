@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("lst",["Function"],[["lstat",,[["std::fs::file",,,,0,"File:fs/dir.g:std.fs.file.lstat"]]]]);

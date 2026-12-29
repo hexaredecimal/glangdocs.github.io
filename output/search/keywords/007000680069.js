@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("phi",["Function"],[["phi",,[["std::math",,,,0,"File:math/constants.g:std.math.phi"]]]]);

@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("File:string/replace.g","replace.g");NDSummary.OnSummaryLoaded("File:string/replace.g",[["C#","CSharp"]],[["Functions","Function"],["Groups","Group"]],[[631,0,1,"Functions","Functions"],[632,0,0,"<span class=\"Qualifier\">String::</span>&#8203;replace_char","String.replace_char"]]);

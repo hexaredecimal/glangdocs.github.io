@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("uns",["Function"],[["unset_var",,[["std::env",,,,0,"File:env.g:std.env.unset_var"]]],["unsetenv",,[["std::os",,,,0,"File:os.g:std.os.unsetenv"]]]]);

@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("csv",["Struct"],[["csv",,[["std.codec",,,,0,"File:codec/csv.g:std.codec.csv","CSharpClass:std.codec.csv"]]]]);

@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("ful",["Function"],[["full_rune",,[["std::unicode::utf8",,,,0,"File:unicode/utf8/encode.g:std.unicode.utf8.full_rune"]]],["full_rune_in_string",,[["std::unicode::utf8",,,,0,"File:unicode/utf8/encode.g:std.unicode.utf8.full_rune_in_string"]]]]);

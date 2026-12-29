@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.reflect.EnumMemberInfo","EnumMemberInfo");NDSummary.OnSummaryLoaded("CSharpClass:std.reflect.EnumMemberInfo",[["C#","CSharp"]],[["Structs","Struct"]],[[587,0,0,"<span class=\"Qualifier\">std.&#8203;reflect.</span>&#8203;EnumMemberInfo"]]);

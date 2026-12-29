@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("hom",["Function"],[["home_dir",,[["std::env",,,,0,"File:env.g:std.env.home_dir"]]]]);

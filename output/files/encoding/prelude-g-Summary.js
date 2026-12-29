@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("File:encoding/prelude.g","prelude.g");NDSummary.OnSummaryLoaded("File:encoding/prelude.g",[["C#","CSharp"]],[["Structs","Struct"]],[[318,0,0,"<span class=\"Qualifier\">std.</span>&#8203;encoding","std.encoding"]]);

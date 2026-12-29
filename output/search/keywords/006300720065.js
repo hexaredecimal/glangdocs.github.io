@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("cre",["Function"],[["create",,[["std::fs",,,,0,"File:fs.g:std.fs.create"],["std::fs::file::File",,,,0,"File:fs/file.g:std.fs.file.File.create"]]],["create_dir",,[["std::fs",,,,0,"File:fs.g:std.fs.create_dir"],["std::fs::file",,,,0,"File:fs/dir.g:std.fs.file.create_dir"]]]]);

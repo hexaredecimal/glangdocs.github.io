@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("dur",["Struct"],[["Duration",,[["std.time",,,,0,"File:time/duration.g:std.time.Duration","CSharpClass:std.time.Duration"]]]]);

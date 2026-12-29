@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("ado",["Function"],[["adopt",,[["std::memory",,,,0,"File:memory/owned.g:std.memory.adopt"]]]]);

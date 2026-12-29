@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("ren",["Function","Struct"],[["rename",,[["std::fs",,,,0,"File:fs.g:std.fs.rename"],["std::fs::file",,,,0,"File:fs/dir.g:std.fs.file.rename"]]],["render",,[["std",,,,1,"File:render/types.g:std.render","CSharpClass:std.render"]]]]);

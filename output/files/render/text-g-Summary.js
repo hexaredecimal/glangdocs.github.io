@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("File:render/text.g","text.g");NDSummary.OnSummaryLoaded("File:render/text.g",[["C#","CSharp"]],[["Functions","Function"],["Groups","Group"]],[[540,0,1,"Functions","Functions"],[541,0,0,"<span class=\"Qualifier\">std::&#8203;render::</span>&#8203;quote","std.render.quote"]]);

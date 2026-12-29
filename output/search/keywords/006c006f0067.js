@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("log",["Function"],[["log",,[["std::math",,,,0,"File:math/exp.g:std.math.log"]]],["log10",,[["std::math",,,,0,"File:math/exp.g:std.math.log10"]]],["log1p",,[["std::math",,,,0,"File:math/exp.g:std.math.log1p"]]],["log2",,[["std::math",,,,0,"File:math/exp.g:std.math.log2"]]]]);

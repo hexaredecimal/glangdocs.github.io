@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("asm",["Function"],[["asm",,[["std",,,,0,"File:low.g:std.asm"],["std::low",,,,0,"File:low.g:std.low.asm"]]]]);

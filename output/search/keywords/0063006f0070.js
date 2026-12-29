@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("cop",["Function"],[["copy_file",,[["std::fs",,,,0,"File:fs.g:std.fs.copy_file"],["std::fs::file",,,,0,"File:fs/file.g:std.fs.file.copy_file"]]],["copysign",,[["std::math",,,,0,"File:math/constants.g:std.math.copysign"]]]]);

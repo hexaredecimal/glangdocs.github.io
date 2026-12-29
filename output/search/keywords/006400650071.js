@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("deq",["Struct","Function"],[["Deque",,[["std",,,,0,"File:container/deque.g:std.Deque","CSharpClass:std.Deque"]]],["dequeue",,[[,,,,1,"File:container/queue.g:dequeue"]]]]);

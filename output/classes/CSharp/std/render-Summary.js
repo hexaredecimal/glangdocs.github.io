@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.render","render");NDSummary.OnSummaryLoaded("CSharpClass:std.render",[["C#","CSharp"]],[["Structs","Struct"]],[[578,0,0,"<span class=\"Qualifier\">std.</span>&#8203;render"]]);

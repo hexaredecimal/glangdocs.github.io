@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("gcd",["Function"],[["gcd",,[[,,,,0,"File:math/generic.g:gcd"]]]]);

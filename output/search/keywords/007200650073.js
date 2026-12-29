@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("res",["Function"],[["reseed",,[[,,,,0,"File:math/random.g:reseed"]]],["reserve",,[["String",,,,0,"File:string/string.g:String.reserve"]]],["reset",,[[,,,,0,"File:binary/buffer.g:reset"]]],["resize",,[["std::memory",,,,0,"File:memory/owned.g:std.memory.resize"]]]]);

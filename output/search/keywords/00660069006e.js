@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("fin",["Function"],[["find_attribute",,[["std::reflect",,,,0,"File:reflect/attrs.g:std.reflect.find_attribute"]]],["find_index",,[[,,,,0,"File:algo/search.g:find_index"]]],["find_last_index",,[[,,,,0,"File:algo/search.g:find_last_index"]]]]);

@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("File:index.g","index.g");NDSummary.OnSummaryLoaded("File:index.g",[["C#","CSharp"]],[["Functions","Function"],["Groups","Group"]],[[948,0,1,"Functions","Functions"],[949,0,0,"__go_slice_get","__go_slice_get"],[950,0,0,"__go_slice_set","__go_slice_set"]]);

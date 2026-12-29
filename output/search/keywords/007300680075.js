@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("shu",["Function"],[["shuffle",,[[,,,,0,"File:math/random.g:shuffle"]]]]);

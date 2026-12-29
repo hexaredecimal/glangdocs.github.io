@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("fir",["Function","Variable"],[["first",,[[,,,,0,"File:algo/lazy/consumers.g:first"],["std.Pair",,,,1,"File:container/pair.g:std.Pair.first","CSharpClass:std.Pair:first"]]],["first_or",,[[,,,,0,"File:algo/lazy/consumers.g:first_or"]]],["first_some",,[[,,,,0,"File:compare.g:first_some"]]]]);

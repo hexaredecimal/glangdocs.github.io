@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("dot",["Function"],[["dot",,[[,,,,0,"File:geom/vector.g:dot"]]]]);

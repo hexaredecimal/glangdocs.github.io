@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("dig",["Struct"],[["digest",,[["std",,,,0,"File:digest/types.g:std.digest","CSharpClass:std.digest"]]]]);

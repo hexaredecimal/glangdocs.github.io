@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("File:convert/prelude.g","prelude.g");NDSummary.OnSummaryLoaded("File:convert/prelude.g",[["C#","CSharp"]],[["Structs","Struct"]],[[270,0,0,"<span class=\"Qualifier\">std.</span>&#8203;convert","std.convert"]]);

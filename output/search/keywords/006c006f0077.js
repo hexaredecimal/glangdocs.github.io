@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("low",["Struct","Function"],[["low",,[["std",,,,0,"File:low.g:std.low","CSharpClass:std.low"]]],["lower_bound",,[[,,,,1,"File:algo/search.g:lower_bound"]]]]);

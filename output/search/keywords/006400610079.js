@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("day",["Function"],[["days_in_month",,[["std::time",,,,0,"File:time/types.g:std.time.days_in_month"]]]]);

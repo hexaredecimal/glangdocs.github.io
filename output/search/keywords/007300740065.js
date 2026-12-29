@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("ste",["Function"],[["stem",,[["std::fs::path",,,,0,"File:fs/path/ops.g:std.fs.path.stem"]]],["step_by",,[[,,,,0,"File:algo/lazy/adaptors.g:step_by"]]]]);

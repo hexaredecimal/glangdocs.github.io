@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("tak",["Function"],[["take",,[[,,,,0,"File:algo/lazy/adaptors.g:take"],["std::memory",,,,0,"File:memory/owned.g:std.memory.take"]]]]);

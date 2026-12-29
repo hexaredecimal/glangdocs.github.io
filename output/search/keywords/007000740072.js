@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("ptr",["Function","Variable"],[["ptr",,[[,,,,0,"File:memory/rc.g:ptr"],["std.memory.Owned",,,,1,"File:memory/owned.g:std.memory.Owned.ptr","CSharpClass:std.memory.Owned:ptr"]]]]);

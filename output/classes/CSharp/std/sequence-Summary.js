@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.sequence","sequence");NDSummary.OnSummaryLoaded("CSharpClass:std.sequence",[["C#","CSharp"]],[["Structs","Struct"]],[[17,0,0,"<span class=\"Qualifier\">std.</span>&#8203;sequence"]]);

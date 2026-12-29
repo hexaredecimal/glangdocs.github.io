@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("fac",["Function"],[["factorial",,[[,,,,0,"File:math/generic.g:factorial"]]]]);

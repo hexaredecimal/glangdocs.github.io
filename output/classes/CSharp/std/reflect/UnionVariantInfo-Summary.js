@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.reflect.UnionVariantInfo","UnionVariantInfo");NDSummary.OnSummaryLoaded("CSharpClass:std.reflect.UnionVariantInfo",[["C#","CSharp"]],[["Structs","Struct"]],[[586,0,0,"<span class=\"Qualifier\">std.&#8203;reflect.</span>&#8203;UnionVariantInfo"]]);

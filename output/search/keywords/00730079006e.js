@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("syn",["Function"],[["sync",,[[,,,,0,"File:fs/file.g:sync"]]]]);

@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("env",["Struct","Function"],[["env",,[["std",,,,0,"File:env.g:std.env","CSharpClass:std.env"]]],["environ",,[["std::env",,,,1,"File:env.g:std.env.environ"]]]]);

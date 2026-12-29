@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("err",["Struct","Function"],[["Err",,[["std",,,,0,"File:result.g:std.Err","CSharpClass:std.Err"],[,"err",,,1,"File:result.g:err"]]],["err_opt",,[[,,,,1,"File:result.g:err_opt"]]],["error",,[["std",,,,1,"File:result.g:std.error"]]]]);

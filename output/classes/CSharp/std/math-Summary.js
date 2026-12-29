@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.math","math");NDSummary.OnSummaryLoaded("CSharpClass:std.math",[["C#","CSharp"]],[["Structs","Struct"]],[[447,0,0,"<span class=\"Qualifier\">std.</span>&#8203;math"]]);

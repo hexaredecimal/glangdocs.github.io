@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("File:algo/sort/custom.g","custom.g");NDSummary.OnSummaryLoaded("File:algo/sort/custom.g",[["C#","CSharp"]],[["Functions","Function"],["Groups","Group"]],[[13,0,1,"Functions","Functions"],[14,0,0,"str_less","str_less"],[15,0,0,"sort_strings","sort_strings"],[16,0,0,"is_sorted_strings","is_sorted_strings"]]);

@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("exp",["Function"],[["exp",,[["std::math",,,,0,"File:math/exp.g:std.math.exp"]]],["exp2",,[["std::math",,,,0,"File:math/exp.g:std.math.exp2"]]],["expect",,[[,,,,0,"File:option.g:expect"]]],["expm1",,[["std::math",,,,0,"File:math/exp.g:std.math.expm1"]]]]);

@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("abs",["Function"],[["abs",,[[,,,,0,"File:math/generic.g:abs"],["std::fs::path",,,,0,"File:fs/path/ops.g:std.fs.path.abs"]]]]);

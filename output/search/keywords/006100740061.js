@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("ata",["Function"],[["atan",,[["std::math",,,,0,"File:math/trig.g:std.math.atan"]]],["atan2",,[["std::math",,,,0,"File:math/trig.g:std.math.atan2"]]]]);

@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("pai",["Struct","Function"],[["Pair",,[["std",,,,0,"File:container/pair.g:std.Pair","CSharpClass:std.Pair"],[,"pair",,,1,"File:container/pair.g:pair"]]]]);

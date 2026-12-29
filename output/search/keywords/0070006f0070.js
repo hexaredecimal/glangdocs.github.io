@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("pop",["Function"],[["pop",,[[,,,,0,"File:container/heap.g:pop"]]],["pop_back",,[[,,,,0,"File:container/deque.g:pop_back"]]],["pop_front",,[[,,,,0,"File:container/deque.g:pop_front"]]]]);

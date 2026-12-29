@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("len",["Function"],[["len",,[[,,,,0,"File:string/core.g:len"],["std::reflect::Value",,,,0,"File:reflect/value.g:std.reflect.Value.len"],["String",,,,0,"File:string/string.g:String.len"]]],["length",,[[,,,,0,"File:string/core.g:length"]]]]);

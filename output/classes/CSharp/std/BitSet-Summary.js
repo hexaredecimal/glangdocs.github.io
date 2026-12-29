@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.BitSet","BitSet");NDSummary.OnSummaryLoaded("CSharpClass:std.BitSet",[["C#","CSharp"]],[["Structs","Struct"]],[[229,0,0,"<span class=\"Qualifier\">std.</span>&#8203;BitSet"]]);

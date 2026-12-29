@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("zer",["Function"],[["zero_pad",,[["std::render",,,,0,"File:render/numbers.g:std.render.zero_pad"]]],["zero_value",,[["std::reflect",,,,0,"File:reflect/value.g:std.reflect.zero_value"]]]]);

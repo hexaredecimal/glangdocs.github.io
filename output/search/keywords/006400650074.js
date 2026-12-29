@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("det",["Function"],[["detach",,[["String",,,,0,"File:string/string.g:String.detach"]]]]);

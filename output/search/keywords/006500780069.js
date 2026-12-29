@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("exi",["Function"],[["exists",,[["std::fs",,,,0,"File:fs.g:std.fs.exists"],["std::fs::file",,,,0,"File:fs/dir.g:std.fs.file.exists"]]],["exit",,[["std::os",,,,0,"File:os.g:std.os.exit"]]]]);

@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("std",["Struct"],[["std",,[[,,,,0,"File:prelude.g:std","CSharpClass:std"]]]]);

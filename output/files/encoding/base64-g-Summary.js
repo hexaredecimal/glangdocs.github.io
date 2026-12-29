@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("File:encoding/base64.g","base64.g");NDSummary.OnSummaryLoaded("File:encoding/base64.g",[["C#","CSharp"]],[["Functions","Function"],["Groups","Group"]],[[334,0,1,"Functions","Functions"],[335,0,0,"base64_digit","base64_digit"],[336,0,0,"base64_value","base64_value"]]);

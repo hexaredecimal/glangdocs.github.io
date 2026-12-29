@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.binary","binary");NDSummary.OnSummaryLoaded("CSharpClass:std.binary",[["C#","CSharp"]],[["Structs","Struct"]],[[76,0,0,"<span class=\"Qualifier\">std.</span>&#8203;binary"]]);

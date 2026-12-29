@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("bas",["Function","Struct"],[["base",,[["std::fs::path",,,,0,"File:fs/path/ops.g:std.fs.path.base"]]],["base64",,[["std.codec",,,,1,"File:codec/base64.g:std.codec.base64","CSharpClass:std.codec.base64"]]],["base64_digit",,[[,,,,0,"File:encoding/base64.g:base64_digit"]]],["base64_value",,[[,,,,0,"File:encoding/base64.g:base64_value"]]]]);

@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("sum",["Function"],[["sum",,[[,,,,0,"File:algo/aggregate.g:sum"]]]]);

@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("utf",["Function","Struct"],[["utf_max",,[["std::unicode::utf8",,,,0,"File:unicode/utf8/types.g:std.unicode.utf8.utf_max"]]],["utf8",,[["std.unicode",,,,1,"File:unicode/utf8/types.g:std.unicode.utf8","CSharpClass:std.unicode.utf8"]]]]);

@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.Pair","Pair");NDSummary.OnSummaryLoaded("CSharpClass:std.Pair",[["C#","CSharp"]],[["Groups","Group"],["Structs","Struct"],["Variables","Variable"]],[[201,0,1,"<span class=\"Qualifier\">std.</span>&#8203;Pair"],[202,0,0,"Variables","Variables"],[203,0,2,"first","first"],[204,0,2,"second","second"]]);

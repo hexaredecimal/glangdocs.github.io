@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("sqr",["Function"],[["sqrt",,[[,,,,0,"File:math/generic.g:sqrt"]]],["sqrt2",,[["std::math",,,,0,"File:math/constants.g:std.math.sqrt2"]]]]);

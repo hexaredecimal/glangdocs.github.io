@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("rsp",["Function"],[["rsplit_once",,[[,,,,0,"File:string/search.g:rsplit_once"]]]]);

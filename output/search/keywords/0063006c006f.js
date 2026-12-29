@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("clo",["Function"],[["clone",,[[,,,,0,"File:algo/sort/search.g:clone"],["std::binary",,,,0,"File:binary/core.g:std.binary.clone"],["std::memory",,,,0,"File:memory/owned.g:std.memory.clone"],["String",,,,0,"File:string/string.g:String.clone"]]],["close",,[[,,,,0,"File:fs/file.g:close"]]]]);

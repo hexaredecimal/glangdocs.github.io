@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("aco",["Function"],[["acos",,[["std::math",,,,0,"File:math/trig.g:std.math.acos"]]]]);

@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("sor",["Struct","Function"],[["sort",,[["std.algo",,,,0,"File:algo/sort/order.g:std.algo.sort","CSharpClass:std.algo.sort"],[,,,,1,"File:algo/sort/order.g:sort"]]],["sort_desc",,[[,,,,1,"File:algo/sort/order.g:sort_desc"]]],["sort_strings",,[[,,,,1,"File:algo/sort/custom.g:sort_strings"]]]]);

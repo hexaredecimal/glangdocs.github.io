@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("ref",["Struct","Function"],[["reflect",,[["std",,,,0,"File:reflect/types.g:std.reflect","CSharpClass:std.reflect"]]],["reflect_to_json",,[["std::codec::json",,,,1,"File:codec/json/codec.g:std.codec.json.reflect_to_json"]]]]);

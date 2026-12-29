@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("laz",["Struct","Function"],[["Lazy",,[["std",,,,0,"File:algo/lazy/core.g:std.Lazy","CSharpClass:std.Lazy"]]],["lazy_from",,[[,,,,1,"File:algo/lazy/core.g:lazy_from"]]]]);

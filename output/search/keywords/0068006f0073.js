@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("hos",["Function"],[["hostname",,[["std::os",,,,0,"File:os.g:std.os.hostname"]]]]);

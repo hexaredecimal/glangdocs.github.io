@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("joi",["Function"],[["join",,[[,,,,0,"File:string/split.g:join"],["std::binary",,,,0,"File:binary/transform.g:std.binary.join"],["std::fs::path",,,,0,"File:fs/path/ops.g:std.fs.path.join"]]],["join_all",,[["std::fs::path",,,,0,"File:fs/path/ops.g:std.fs.path.join_all"]]]]);

@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("min",["Function","Struct"],[["min",,[[,,,,0,"File:algo/lazy/consumers.g:min"]]],["min_elem",,[[,,,,0,"File:algo/sort/search.g:min_elem"]]],["min_element",,[[,,,,0,"File:algo/aggregate.g:min_element"]]],["MinHeap",,[["std",,,,1,"File:container/heap.g:std.MinHeap","CSharpClass:std.MinHeap"]]]]);

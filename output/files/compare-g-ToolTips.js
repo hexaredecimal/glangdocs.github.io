@@ -1,0 +1,1 @@
+﻿NDContentPage.OnToolTipsLoaded({1038:"<div class=\"NDToolTip TEnumeration LCSharp\"><div id=\"NDPrototype1038\" class=\"NDPrototype\"><div class=\"PSection PPlainSection\"><span class=\"SHKeyword\">enum</span> std::Ordering</div></div><div class=\"TTSummary\">Three-way ordering result modeled after Rust\'s `Ordering` and Go\'s `cmp.Compare`.</div></div>"});

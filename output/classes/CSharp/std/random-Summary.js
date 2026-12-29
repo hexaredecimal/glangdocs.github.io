@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.random","random");NDSummary.OnSummaryLoaded("CSharpClass:std.random",[["C#","CSharp"]],[["Structs","Struct"]],[[903,0,0,"<span class=\"Qualifier\">std.</span>&#8203;random"]]);

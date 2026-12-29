@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("try",["Function"],[["try_product",,[[,,,,0,"File:algo/aggregate.g:try_product"]]],["try_set",,[[,,,,0,"File:container/array.g:try_set"]]],["try_sum",,[[,,,,0,"File:algo/aggregate.g:try_sum"]]]]);

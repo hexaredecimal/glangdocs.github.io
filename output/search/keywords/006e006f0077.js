@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("now",["Function"],[["now_nanos",,[["std::time",,,,0,"File:time/types.g:std.time.now_nanos"]]]]);

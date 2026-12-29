@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("arr",["Struct","Function"],[["Array",,[["std",,,,0,"File:container/array.g:std.Array","CSharpClass:std.Array"]]],["array_len",,[["std::reflect::Type",,,,1,"File:reflect/types.g:std.reflect.Type.array_len"]]],["array_val",,[["std::codec::json",,,,1,"File:codec/json/value.g:std.codec.json.array_val"]]]]);

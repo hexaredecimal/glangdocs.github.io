@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.Some","Some");NDSummary.OnSummaryLoaded("CSharpClass:std.Some",[["C#","CSharp"]],[["Groups","Group"],["Structs","Struct"],["Variables","Variable"]],[[993,0,1,"<span class=\"Qualifier\">std.</span>&#8203;Some"],[994,0,0,"Variables","Variables"],[995,0,2,"value","value"]]);

@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("che",["Function"],[["checked_log",,[["std::math",,,,0,"File:math/exp.g:std.math.checked_log"]]],["checked_sqrt",,[["std::math",,,,0,"File:math/exp.g:std.math.checked_sqrt"]]]]);

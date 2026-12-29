@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("see",["Function"],[["seed",,[[,,,,0,"File:random.g:seed"]]],["seek",,[[,,,,0,"File:fs/file.g:seek"]]]]);

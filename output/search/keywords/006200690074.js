@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("bit",["Struct"],[["BitSet",,[["std",,,,0,"File:container/bitset.g:std.BitSet","CSharpClass:std.BitSet"]]]]);

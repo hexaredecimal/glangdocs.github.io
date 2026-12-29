@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("les",["Function"],[["less",,[[,,,,0,"File:compare.g:less"]]]]);

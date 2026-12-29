@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("vol",["Function"],[["volume_name",,[["std::fs::path",,,,0,"File:fs/path/core.g:std.fs.path.volume_name"]]],["volume_name_len",,[["std::fs::path",,,,0,"File:fs/path/core.g:std.fs.path.volume_name_len"]]]]);

@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("var",["Function"],[["var_or",,[["std::env",,,,0,"File:env.g:std.env.var_or"]]]]);

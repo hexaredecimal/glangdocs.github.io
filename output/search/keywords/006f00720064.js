@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("ord",["Function","Enumeration"],[["Ordering",,[[,"ordering",,,0,"File:compare.g:ordering"],["std",,,,1,"File:compare.g:std.Ordering"]]]]);

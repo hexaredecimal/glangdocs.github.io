@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("tru",["Function"],[["trunc",,[["std::math",,,,0,"File:math/constants.g:std.math.trunc"]]],["truncate",,[[,,,,0,"File:binary/buffer.g:truncate"]]]]);

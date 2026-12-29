@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.Deque","Deque");NDSummary.OnSummaryLoaded("CSharpClass:std.Deque",[["C#","CSharp"]],[["Structs","Struct"]],[[247,0,0,"<span class=\"Qualifier\">std.</span>&#8203;Deque"]]);

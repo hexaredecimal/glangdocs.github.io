@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("som",["Struct","Function"],[["Some",,[["std",,,,0,"File:option.g:std.Some","CSharpClass:std.Some"],[,"some",,,1,"File:option.g:some"],["std","some",,,1,"File:option.g:std.some"]]]]);

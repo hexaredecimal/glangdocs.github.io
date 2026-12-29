@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("mat",["Function","Struct"],[["match",,[["std::fs::path",,,,0,"File:fs/path/match.g:std.fs.path.match"]]],["math",,[["std",,,,1,"File:math/constants.g:std.math","CSharpClass:std.math"]]]]);

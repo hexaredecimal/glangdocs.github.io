@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("asi",["Function"],[["asin",,[["std::math",,,,0,"File:math/trig.g:std.math.asin"]]]]);

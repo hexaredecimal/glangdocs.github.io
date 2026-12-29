@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:Rect","Rect");NDSummary.OnSummaryLoaded("CSharpClass:Rect",[["C#","CSharp"]],[["Structs","Struct"]],[[407,0,0,"Rect"]]);

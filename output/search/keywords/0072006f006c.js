@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("rol",["Function"],[["roll",,[[,,,,0,"File:math/random.g:roll"]]]]);

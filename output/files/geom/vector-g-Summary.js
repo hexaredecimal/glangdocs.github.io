@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("File:geom/vector.g","vector.g");NDSummary.OnSummaryLoaded("File:geom/vector.g",[["C#","CSharp"]],[["Functions","Function"],["Groups","Group"],["Structs","Struct"]],[[403,0,2,"Vec2","Vec2"],[404,0,2,"Vec3","Vec3"],[405,0,1,"Functions","Functions"],[406,0,0,"dot","dot"]]);

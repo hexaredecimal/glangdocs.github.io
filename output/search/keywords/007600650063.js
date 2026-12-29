@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("vec",["Struct"],[["Vec2",,[[,,,,0,"File:geom/vector.g:Vec2","CSharpClass:Vec2"]]],["Vec3",,[[,,,,0,"File:geom/vector.g:Vec3","CSharpClass:Vec3"]]]]);

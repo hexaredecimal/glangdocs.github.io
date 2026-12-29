@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("siz",["Function"],[["size",,[["std::reflect::Type",,,,0,"File:reflect/types.g:std.reflect.Type.size"],["String",,,,0,"File:string/string.g:String.size"]]]]);

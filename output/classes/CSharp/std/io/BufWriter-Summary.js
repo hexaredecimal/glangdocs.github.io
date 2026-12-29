@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.io.BufWriter","BufWriter");NDSummary.OnSummaryLoaded("CSharpClass:std.io.BufWriter",[["C#","CSharp"]],[["Structs","Struct"]],[[364,0,0,"<span class=\"Qualifier\">std.&#8203;io.</span>&#8203;BufWriter"]]);

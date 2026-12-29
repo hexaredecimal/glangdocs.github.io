@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("lcm",["Function"],[["lcm",,[[,,,,0,"File:math/generic.g:lcm"]]]]);

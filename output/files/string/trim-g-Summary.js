@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("File:string/trim.g","trim.g");NDSummary.OnSummaryLoaded("File:string/trim.g",[["C#","CSharp"]],[["Functions","Function"],["Groups","Group"]],[[579,0,1,"Functions","Functions"],[580,0,0,"<span class=\"Qualifier\">String::</span>&#8203;is_blank","String.is_blank"]]);

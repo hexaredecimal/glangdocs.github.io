@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.codec.hex","hex");NDSummary.OnSummaryLoaded("CSharpClass:std.codec.hex",[["C#","CSharp"]],[["Structs","Struct"]],[[141,0,0,"<span class=\"Qualifier\">std.&#8203;codec.</span>&#8203;hex"]]);

@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("File:io/error.g","error.g");NDSummary.OnSummaryLoaded("File:io/error.g",[["C#","CSharp"]],[["Functions","Function"],["Groups","Group"]],[[416,0,1,"Functions","Functions"],[417,0,0,"eprintln","eprintln"]]);

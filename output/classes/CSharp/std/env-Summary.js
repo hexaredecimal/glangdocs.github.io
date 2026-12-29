@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.env","env");NDSummary.OnSummaryLoaded("CSharpClass:std.env",[["C#","CSharp"]],[["Structs","Struct"]],[[1015,0,0,"<span class=\"Qualifier\">std.</span>&#8203;env"]]);

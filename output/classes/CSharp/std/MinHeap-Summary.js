@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.MinHeap","MinHeap");NDSummary.OnSummaryLoaded("CSharpClass:std.MinHeap",[["C#","CSharp"]],[["Structs","Struct"]],[[237,0,0,"<span class=\"Qualifier\">std.</span>&#8203;MinHeap"]]);

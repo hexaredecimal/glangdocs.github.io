@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("File:digest/types.g","types.g");NDSummary.OnSummaryLoaded("File:digest/types.g",[["C#","CSharp"]],[["Structs","Struct"]],[[271,0,0,"<span class=\"Qualifier\">std.</span>&#8203;digest","std.digest"]]);

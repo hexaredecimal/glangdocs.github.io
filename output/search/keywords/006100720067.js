@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("arg",["Function"],[["arg",,[["std::env",,,,0,"File:env.g:std.env.arg"]]],["args",,[["std::env",,,,0,"File:env.g:std.env.args"],["std::os",,,,0,"File:os.g:std.os.args"]]]]);

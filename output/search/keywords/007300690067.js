@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("sig",["Function"],[["sign",,[[,,,,0,"File:math/generic.g:sign"]]],["signbit",,[["std::math",,,,0,"File:math/constants.g:std.math.signbit"]]],["signed_int",,[["std::render",,,,0,"File:render/numbers.g:std.render.signed_int"]]]]);

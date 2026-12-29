@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("chd",["Function"],[["chdir",,[["std::env",,,,0,"File:env.g:std.env.chdir"],["std::os",,,,0,"File:os.g:std.os.chdir"]]]]);

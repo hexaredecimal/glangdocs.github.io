@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("dir",["Function","Struct"],[["dir",,[["std::fs::path",,,,0,"File:fs/path/ops.g:std.fs.path.dir"]]],["DirEntry",,[["std.fs.file",,,,1,"File:fs/types.g:std.fs.file.DirEntry","CSharpClass:std.fs.file.DirEntry"]]]]);

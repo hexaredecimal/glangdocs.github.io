@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("ext",["Function"],[["ext",,[["std::fs::path",,,,0,"File:fs/path/ops.g:std.fs.path.ext"]]],["extend",,[[,,,,0,"File:container/list.g:extend"]]],["extension",,[["std::fs::path",,,,0,"File:fs/path/ops.g:std.fs.path.extension"]]]]);

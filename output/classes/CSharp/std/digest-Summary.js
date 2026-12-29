@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.digest","digest");NDSummary.OnSummaryLoaded("CSharpClass:std.digest",[["C#","CSharp"]],[["Structs","Struct"]],[[271,0,0,"<span class=\"Qualifier\">std.</span>&#8203;digest"]]);

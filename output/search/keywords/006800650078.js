@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("hex",["Struct","Function"],[["hex",,[["std.codec",,,,0,"File:codec/hex.g:std.codec.hex","CSharpClass:std.codec.hex"],["std::render",,,,1,"File:render/numbers.g:std.render.hex"]]],["hex_u64",,[["std::render",,,,1,"File:render/numbers.g:std.render.hex_u64"]]],["hex_upper",,[["std::render",,,,1,"File:render/numbers.g:std.render.hex_upper"]]]]);

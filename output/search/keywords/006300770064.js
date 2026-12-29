@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("cwd",["Function"],[["cwd",,[["std::env",,,,0,"File:env.g:std.env.cwd"],["std::os",,,,0,"File:os.g:std.os.cwd"]]]]);

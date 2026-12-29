@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("ler",["Function"],[["lerp",,[["std::math",,,,0,"File:math/constants.g:std.math.lerp"]]]]);

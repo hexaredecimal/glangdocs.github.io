@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.reflect.AttributeInfo","AttributeInfo");NDSummary.OnSummaryLoaded("CSharpClass:std.reflect.AttributeInfo",[["C#","CSharp"]],[["Structs","Struct"]],[[558,0,0,"<span class=\"Qualifier\">std.&#8203;reflect.</span>&#8203;AttributeInfo"]]);

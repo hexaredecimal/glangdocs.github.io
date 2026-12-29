@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("inf",["Function"],[["inf",,[["std::math",,,,0,"File:math/constants.g:std.math.inf"]]]]);

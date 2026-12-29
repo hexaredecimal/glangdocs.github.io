@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("sim",["Function"],[["simple_fold",,[["std::unicode",,,,0,"File:unicode/fold.g:std.unicode.simple_fold"]]]]);

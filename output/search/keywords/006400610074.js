@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("dat",["Function","Struct"],[["data",,[["std::string",,,,0,"File:string/string.g:std.string.data"],["String",,,,0,"File:string/string.g:String.data"]]],["DateTime",,[["std.time",,,,1,"File:time/datetime.g:std.time.DateTime","CSharpClass:std.time.DateTime"]]]]);

@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("num",["Function"],[["num_fields",,[["std::reflect::Type",,,,0,"File:reflect/types.g:std.reflect.Type.num_fields"]]],["number_val",,[["std::codec::json",,,,0,"File:codec/json/value.g:std.codec.json.number_val"]]]]);

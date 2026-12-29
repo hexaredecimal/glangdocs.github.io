@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("oct",["Function"],[["oct",,[["std::render",,,,0,"File:render/numbers.g:std.render.oct"]]]]);

@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:Random","Random");NDSummary.OnSummaryLoaded("CSharpClass:Random",[["C#","CSharp"]],[["Structs","Struct"]],[[435,0,0,"Random"]]);

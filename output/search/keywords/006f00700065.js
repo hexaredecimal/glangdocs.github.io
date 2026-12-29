@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("ope",["Function"],[["open",,[["std::fs",,,,0,"File:fs.g:std.fs.open"],["std::fs::file::File",,,,0,"File:fs/file.g:std.fs.file.File.open"]]],["open_append",,[["std::fs::file::File",,,,0,"File:fs/file.g:std.fs.file.File.open_append"]]]]);

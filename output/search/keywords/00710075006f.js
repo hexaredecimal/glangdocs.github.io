@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("quo",["Function"],[["quote",,[["std::convert",,,,0,"File:convert/quotes.g:std.convert.quote"],["std::render",,,,0,"File:render/text.g:std.render.quote"]]],["quote_ascii",,[["std::convert",,,,0,"File:convert/quotes.g:std.convert.quote_ascii"]]],["quote_rune",,[["std::convert",,,,0,"File:convert/quotes.g:std.convert.quote_rune"]]]]);

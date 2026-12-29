@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("gro",["Function"],[["grow_deque",,[[,,,,0,"File:container/deque.g:grow_deque"]]]]);

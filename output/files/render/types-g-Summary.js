@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("File:render/types.g","types.g");NDSummary.OnSummaryLoaded("File:render/types.g",[["C#","CSharp"]],[["Structs","Struct"]],[[578,0,0,"<span class=\"Qualifier\">std.</span>&#8203;render","std.render"]]);

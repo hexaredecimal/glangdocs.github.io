@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.reflect.MapEntry","MapEntry");NDSummary.OnSummaryLoaded("CSharpClass:std.reflect.MapEntry",[["C#","CSharp"]],[["Structs","Struct"]],[[634,0,0,"<span class=\"Qualifier\">std.&#8203;reflect.</span>&#8203;MapEntry"]]);

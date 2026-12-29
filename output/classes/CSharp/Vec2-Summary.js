@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:Vec2","Vec2");NDSummary.OnSummaryLoaded("CSharpClass:Vec2",[["C#","CSharp"]],[["Structs","Struct"]],[[403,0,0,"Vec2"]]);

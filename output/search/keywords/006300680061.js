@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("cha",["Function"],[["chain",,[[,,,,0,"File:algo/lazy/adaptors.g:chain"]]]]);

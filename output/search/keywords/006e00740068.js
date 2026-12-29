@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("nth",["Function"],[["nth",,[[,,,,0,"File:algo/lazy/consumers.g:nth"]]],["nth_or",,[[,,,,0,"File:algo/lazy/consumers.g:nth_or"]]]]);

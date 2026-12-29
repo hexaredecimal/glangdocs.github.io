@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.memory.Owned","Owned");NDSummary.OnSummaryLoaded("CSharpClass:std.memory.Owned",[["C#","CSharp"]],[["Groups","Group"],["Structs","Struct"],["Variables","Variable"]],[[523,0,1,"<span class=\"Qualifier\">std.&#8203;memory.</span>&#8203;Owned"],[524,0,0,"Variables","Variables"],[525,0,2,"ptr","ptr"],[526,0,2,"count","count"]]);

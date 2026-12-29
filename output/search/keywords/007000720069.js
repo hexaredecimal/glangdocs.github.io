@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("pri",["Function","Struct"],[["print",,[["std",,,,0,"File:io/print.g:std.print"]]],["println",,[["std",,,,0,"File:io/print.g:std.println"]]],["PriorityQueue",,[["std",,,,1,"File:container/heap.g:std.PriorityQueue","CSharpClass:std.PriorityQueue"]]]]);

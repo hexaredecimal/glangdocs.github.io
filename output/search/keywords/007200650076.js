@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("rev",["Function"],[["reverse",,[[,,,,0,"File:algo/sort/order.g:reverse"],["std::binary",,,,0,"File:binary/transform.g:std.binary.reverse"]]]]);

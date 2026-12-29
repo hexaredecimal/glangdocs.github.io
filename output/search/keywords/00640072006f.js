@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("dro",["Function"],[["drop",,[[,,,,0,"File:algo/lazy/adaptors.g:drop"]]]]);

@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("kin",["Function","Enumeration"],[["Kind",,[["std::reflect::Type","kind",,,0,"File:reflect/types.g:std.reflect.Type.kind"],["std::reflect::Value","kind",,,0,"File:reflect/value.g:std.reflect.Value.kind"],["std::reflect",,,,1,"File:reflect/types.g:std.reflect.Kind"]]]]);

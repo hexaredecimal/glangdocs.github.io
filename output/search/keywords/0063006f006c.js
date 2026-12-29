@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("col",["Function"],[["collect",,[[,,,,0,"File:algo/lazy/consumers.g:collect"]]]]);

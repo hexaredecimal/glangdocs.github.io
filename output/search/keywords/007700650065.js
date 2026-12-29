@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("wee",["Enumeration"],[["Weekday",,[["std::time",,,,0,"File:time/types.g:std.time.Weekday"]]]]);

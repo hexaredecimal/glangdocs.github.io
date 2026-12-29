@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("non",["Struct","Function"],[["None",,[["std",,,,0,"File:option.g:std.None","CSharpClass:std.None"],[,"none",,,1,"File:option.g:none"],["std","none",,,1,"File:option.g:std.none"]]]]);

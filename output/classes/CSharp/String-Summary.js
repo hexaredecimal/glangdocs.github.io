@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:String","String");NDSummary.OnSummaryLoaded("CSharpClass:String",[["C#","CSharp"]],[["Structs","Struct"]],[[742,0,0,"String"]]);

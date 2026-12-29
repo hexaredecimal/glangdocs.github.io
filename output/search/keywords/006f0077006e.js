@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("own",["Struct"],[["Owned",,[["std.memory",,,,0,"File:memory/owned.g:std.memory.Owned","CSharpClass:std.memory.Owned"]]]]);

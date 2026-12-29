@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("adl",["Function"],[["adler32",,[["std::digest",,,,0,"File:digest/adler.g:std.digest.adler32"]]],["adler32_str",,[["std::digest",,,,0,"File:digest/adler.g:std.digest.adler32_str"]]]]);

@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.convert","convert");NDSummary.OnSummaryLoaded("CSharpClass:std.convert",[["C#","CSharp"]],[["Structs","Struct"]],[[270,0,0,"<span class=\"Qualifier\">std.</span>&#8203;convert"]]);

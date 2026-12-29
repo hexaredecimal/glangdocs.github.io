@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("bin",["Function","Struct"],[["bin",,[["std::render",,,,0,"File:render/numbers.g:std.render.bin"]]],["binary",,[["std",,,,1,"File:binary/core.g:std.binary","CSharpClass:std.binary"]]],["binary_search",,[[,,,,0,"File:algo/search.g:binary_search"]]],["binary_search_strings",,[[,,,,0,"File:algo/sort/search.g:binary_search_strings"]]]]);

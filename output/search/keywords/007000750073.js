@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("pus",["Function"],[["push",,[[,,,,0,"File:container/heap.g:push"],["String",,,,0,"File:string/string.g:String.push"]]],["push_back",,[[,,,,0,"File:container/deque.g:push_back"]]],["push_front",,[[,,,,0,"File:container/deque.g:push_front"]]]]);

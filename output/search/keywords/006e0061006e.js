@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("nan",["Function"],[["nan",,[["std::math",,,,0,"File:math/constants.g:std.math.nan"]]]]);

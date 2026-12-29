@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("lim",["Function"],[["limit",,[[,,,,0,"File:algo/lazy/adaptors.g:limit"]]]]);

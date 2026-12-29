@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("File:any.g","any.g");NDSummary.OnSummaryLoaded("File:any.g",[["C#","CSharp"]],[["Structs","Struct"]],[[1054,0,0,"<span class=\"Qualifier\">std.</span>&#8203;any","std.any"]]);

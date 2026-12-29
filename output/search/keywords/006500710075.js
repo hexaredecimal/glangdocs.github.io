@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("equ",["Function"],[["equal",,[["std::binary",,,,0,"File:binary/core.g:std.binary.equal"]]],["equal_fold",,[[,,,,0,"File:string/transform.g:equal_fold"],["std::binary",,,,0,"File:binary/core.g:std.binary.equal_fold"]]],["equals",,[["std::reflect::Type",,,,0,"File:reflect/types.g:std.reflect.Type.equals"]]]]);

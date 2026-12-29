@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("File:string/buffer.g","buffer.g");NDSummary.OnSummaryLoaded("File:string/buffer.g",[["C#","CSharp"]],[["Functions","Function"],["Groups","Group"]],[[739,0,1,"Functions","Functions"],[740,0,0,"<span class=\"Qualifier\">std::&#8203;string::</span>&#8203;format_int","std.string.format_int"],[741,0,0,"format_int","format_int"]]);

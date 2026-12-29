@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("File:fs/path/match.g","match.g");NDSummary.OnSummaryLoaded("File:fs/path/match.g",[["C#","CSharp"]],[["Functions","Function"],["Groups","Group"]],[[323,0,1,"Functions","Functions"],[324,0,0,"<span class=\"Qualifier\">std::&#8203;fs::&#8203;path::</span>&#8203;match","std.fs.path.match"]]);

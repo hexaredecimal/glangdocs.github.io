@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.codec.base64","base64");NDSummary.OnSummaryLoaded("CSharpClass:std.codec.base64",[["C#","CSharp"]],[["Structs","Struct"]],[[189,0,0,"<span class=\"Qualifier\">std.&#8203;codec.</span>&#8203;base64"]]);

@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("cos",["Function"],[["cos",,[["std::math",,,,0,"File:math/trig.g:std.math.cos"]]],["cosh",,[["std::math",,,,0,"File:math/trig.g:std.math.cosh"]]]]);

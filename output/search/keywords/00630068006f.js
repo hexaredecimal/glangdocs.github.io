@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("cho",["Function"],[["choose",,[[,,,,0,"File:random.g:choose"]]]]);

@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("fpo",["Function"],[["fpow",,[["std::math",,,,0,"File:math/exp.g:std.math.fpow"]]]]);

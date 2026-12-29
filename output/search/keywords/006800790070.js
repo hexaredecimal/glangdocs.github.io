@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("hyp",["Function"],[["hypot",,[["std::math",,,,0,"File:math/exp.g:std.math.hypot"]]]]);

@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("File:panic.g","panic.g");NDSummary.OnSummaryLoaded("File:panic.g",[["C#","CSharp"]],[["Functions","Function"],["Groups","Group"]],[[925,0,1,"Functions","Functions"],[926,0,0,"__go_panic","__go_panic"],[927,0,0,"panic","panic"],[928,0,0,"panic_value","panic_value"],[929,0,0,"unreachable","unreachable"]]);

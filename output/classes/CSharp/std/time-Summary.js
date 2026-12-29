@@ -1,0 +1,1 @@
+﻿NDFramePage.OnPageTitleLoaded("CSharpClass:std.time","time");NDSummary.OnSummaryLoaded("CSharpClass:std.time",[["C#","CSharp"]],[["Structs","Struct"]],[[787,0,0,"<span class=\"Qualifier\">std.</span>&#8203;time"]]);

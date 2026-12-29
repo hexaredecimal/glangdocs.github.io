@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("com",["Function"],[["compare",,[[,,,,0,"File:compare.g:compare"],["std::binary",,,,0,"File:binary/core.g:std.binary.compare"],["std::string",,,,0,"File:string/core.g:std.string.compare"]]],["compare_or",,[[,,,,0,"File:compare.g:compare_or"]]]]);

@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("sin",["Function"],[["sin",,[["std::math",,,,0,"File:math/trig.g:std.math.sin"]]],["sincos",,[["std::math",,,,0,"File:math/trig.g:std.math.sincos"]]],["single",,[[,,,,0,"File:algo/lazy/core.g:single"]]],["sinh",,[["std::math",,,,0,"File:math/trig.g:std.math.sinh"]]]]);

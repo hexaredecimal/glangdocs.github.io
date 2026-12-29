@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("rel",["Function"],[["rel",,[["std::fs::path",,,,0,"File:fs/path/ops.g:std.fs.path.rel"]]],["release",,[["std::memory",,,,0,"File:memory/owned.g:std.memory.release"]]]]);

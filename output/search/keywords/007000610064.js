@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("pad",["Function"],[["pad_left",,[[,,,,0,"File:string/transform.g:pad_left"]]],["pad_right",,[[,,,,0,"File:string/transform.g:pad_right"]]]]);

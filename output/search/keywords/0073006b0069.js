@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("ski",["Function"],[["skip",,[[,,,,0,"File:algo/lazy/adaptors.g:skip"]]]]);

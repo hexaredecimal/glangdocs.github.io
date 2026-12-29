@@ -1,0 +1,1 @@
+﻿NDSearch.OnPrefixDataLoaded("cle",["Function"],[["clean",,[["std::fs::path",,,,0,"File:fs/path/core.g:std.fs.path.clean"]]],["clear",,[[,,,,0,"File:container/bitset.g:clear"],["String",,,,0,"File:string/string.g:String.clear"]]],["clear_bit",,[[,,,,0,"File:container/bitset.g:clear_bit"]]]]);
